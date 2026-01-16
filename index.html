@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>JJ Architectural Visualizer</title>
+</head>
+<body>
+
+  <h1>JJ Architectural Visualizer</h1>
+
+  <input type="file" id="imageInput" accept="image/*"><br><br>
+
+  <label>
+    Horário:
+    <select id="timeOfDay">
+      <option value="day">Diurno</option>
+      <option value="night">Noturno</option>
+    </select>
+  </label>
+
+  <br><br>
+
+  <label>
+    Possui água?
+    <select id="hasWater">
+      <option value="yes">Sim</option>
+      <option value="no">Não</option>
+    </select>
+  </label>
+
+  <br><br>
+
+  <button onclick="selectPrompt()">Selecionar Prompt</button>
+
+  <pre id="output"></pre>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

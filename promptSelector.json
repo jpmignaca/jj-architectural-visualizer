@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "reference_image_required": true,
+  "options": {
+    "time_of_day": ["day", "night"],
+    "water_presence": ["yes", "no"]
+  },
+  "mapping": {
+    "day_yes": "PROMPT_DAY_WITH_WATER",
+    "day_no": "PROMPT_DAY_NO_WATER",
+    "night_yes": "PROMPT_NIGHT_WITH_WATER",
+    "night_no": "PROMPT_NIGHT_NO_WATER"
+  }
+}
